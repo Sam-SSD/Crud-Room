@@ -1,0 +1,440 @@
+{
+	"info": {
+		"_postman_id": "1d37c9ec-c072-466e-befb-d0cce88a9ff3",
+		"name": "CrudRoom API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "26530733"
+	},
+	"item": [
+		{
+			"name": "Salas",
+			"item": [
+				{
+					"name": "Crear Sala",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"nombre\": \"Sala Test\",\n  \"capacidad\": 5,\n  \"responsable\": \"Test Responsable\"\n}"
+						},
+						"url": {
+							"raw": "{{baseURL}}/salas",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"salas"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Obtener Salas",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{baseURL}}/salas",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"salas"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Obtener Sala por ID",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{baseURL}}/salas/1",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"salas",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Actualizar Sala",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"nombre\": \"Sala Actualizada\",\n  \"capacidad\": 10,\n  \"responsable\": \"Nuevo Responsable\"\n}"
+						},
+						"url": {
+							"raw": "{{baseURL}}/salas/1",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"salas",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Eliminar Sala",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{baseURL}}/salas/1",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"salas",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Empleados",
+			"item": [
+				{
+					"name": "Crear Empleado",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"nombre\": \"Empleado Test\",\n  \"correo\": \"empleado@test.com\"\n}"
+						},
+						"url": {
+							"raw": "{{baseURL}}/empleados",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"empleados"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Obtener Empleados",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{baseURL}}/empleados",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"empleados"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Obtener Empleado por ID",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{baseURL}}/empleados/1",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"empleados",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Actualizar Empleado",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"nombre\": \"Empleado Actualizado\",\n  \"correo\": \"nuevo@correo.com\"\n}"
+						},
+						"url": {
+							"raw": "{{baseURL}}/empleados/1",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"empleados",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Eliminar Empleado",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{baseURL}}/empleados/1",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"empleados",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Reservas",
+			"item": [
+				{
+					"name": "Crear Reserva",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"id_sala\": 1,\n  \"id_empleado\": 1,\n  \"fecha\": \"2025-08-20\",\n  \"hora_inicio\": \"10:00:00\",\n  \"hora_fin\": \"11:00:00\"\n}"
+						},
+						"url": {
+							"raw": "{{baseURL}}/reservas",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"reservas"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Obtener Reservas con Detalles",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{baseURL}}/reservas",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"reservas"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Buscar Reservas por Empleado",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{baseURL}}/reservas/buscar-empleado?q=juan",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"reservas",
+								"buscar-empleado"
+							],
+							"query": [
+								{
+									"key": "q",
+									"value": "juan"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Buscar Reservas por Sala y Fecha",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{baseURL}}/reservas/buscar-sala-fecha?sala=Sala Test&fecha=2025-08-20",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"reservas",
+								"buscar-sala-fecha"
+							],
+							"query": [
+								{
+									"key": "sala",
+									"value": "Sala Test"
+								},
+								{
+									"key": "fecha",
+									"value": "2025-08-20"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Empleados con Múltiples Reservas",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{baseURL}}/reservas/frecuentes",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"reservas",
+								"frecuentes"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Disponibilidad de Sala",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{baseURL}}/reservas/disponibilidad?sala=Sala Test&fecha=2025-08-20",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"reservas",
+								"disponibilidad"
+							],
+							"query": [
+								{
+									"key": "sala",
+									"value": "Sala Test"
+								},
+								{
+									"key": "fecha",
+									"value": "2025-08-20"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "baseURL",
+			"value": "http://localhost:3000",
+			"type": "default"
+		}
+	]
+}
